@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agrovant</title>
+  <link rel="icon" type="image/x-icon" href="asset/icon.png" class="icon">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body>
+  <header>
+  <div class="logo">
+  <h1>AGROVANT</h1>
+  </div>
+  <nav class="menu">
+    <ul>
+      <li><a href="#home">FUNÇÕES</a></li>
+      <li><a href="#secao1">ESPECIFICAÇÕES</a></li>
+      <li><a href="#secao2">DEPOIMENTOS</a></li>
+    </ul>
+    <button>Agende</button>
+  </nav>
+</header>
+  <section class="linha_home" id="home">
+    <div class="hero">
+      <div class="home_produto">
+        <div class="titulo_principal">
+          <h1>AGROVANT</h1>
+          <p>O drone inteligente para sivicultura de alta performance, descubra já!</p>
+          <button class="demonstracao">QUERO UMA DEMONSTRAÇÃO!</button>
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="container_descricao">
+      <div class="home_produto">
+        
+          <h4>Monitore e aplique defensivos agrícolas com precisão, economia e segurança ambiental</h4>
+
+          <h6>🚁 Ágil 📡Inteligente 🌱Sustentável</h6>
+        
+          <p>Agende agora uma demonstração gratuita na sua fazenda!</p>
+        </div>
+      </div>
+  </section>
+
+  <section class="linha_descricao" id="secao1">
+    <div class="container">
+     
+      <div class="container_opcao">
+        <button class="opcao_stream">Assistir Video ▶</button>
+        <button class="opcao_reportagem">Reportagem</button>
+      </div>
+      <div class="container_especificacoes">
+        <video autoplay muted loop class="video-fundo">
+        <source src="asset/video_real.webm" type="video/mp4" />
+      </video>
+      </div>
+      <div class="container_tabela">
+        <div class="tabelas">
+            <h1>Monitoramento aéreo em tempo real</h1>
+            <p>das áreas de cultivo, identificando pragas, falhas de plantio e estresse hídrico.</p>
+        </div>
+        <div class="tabelas">
+            <h1>Aplicação localizada de defensivos</h1>
+            <p>com mapeamento por GPS e sensores de precisão.</p>
+        </div>
+        <div class="tabelas">
+            <h1>Redução de custos com insumos</h1>
+            <p>e mão de obra.</p>
+        </div>
+        <div class="tabelas">
+            <h1>Cobertura de grandes áreas em poucos minutos</h1>
+            <p>mesmo em terrenos acidentados.</p>
+        </div>
+        <div class="tabelas">
+            <h1>Relatórios automatizados</h1>
+            <p>para análise técnica e tomada de decisão rápida.</p>
+        </div>
+        <div class="tabelas">
+            <h1>E muito mais...</h1>
+            <p></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="linha" id="secao2">
+    <div class="container">
+      <div class="consumidor_img">
+        <div class="container_consumidor1">
+          <div class="opniao">
+            <h2>Quem já testou, recomenda</h2>
+            <p>“Em poucas semanas, conseguimos identificar e tratar áreas críticas que estava comprometendo nossa produtividade.”</p>
+            <p>Carlos Mendes, Engenheiro Florestal, MG</p>
+          </div>
+          <div class="agente"></div>
+          <div class="avaliacao">
+            <h2>⭐⭐⭐⭐⭐</h2>
+            <h2>Mais de 250 fazendas</h2>
+            <p>atendidas em todo o Brasil.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container_login">
+        <div class="social">
+          <div class="home_produto2">
+            <div class="propaganda">
+              <h1>🎯 Pronto para ver de perto?</h1>
+            </div>
+            <div class="equipe">
+              <h4>Nossa equipe técnica vai até você!</h4>
+            </div>
+            <div class="frase">
+              <p>Faça um teste gratuito com o nosso drone em operação real no seu plantio florestal. Sem compromisso, 100% prático</p>
+            </div>
+            <div class="suporte">
+              <p>📞 Suporte: (11)22222-1313 <br> 📱 Atendemos todo o sudeste e centro-oeste</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabelalogin">
+          <div class="registro_login">
+            <form action="" method="post" id="form-login">
+              <label for="nome">Nome Completo:</label>
+              <input type="text" name="nome" id="nome" placeholder="Value" maxlength="30" required>
+
+              <label for="tel">Celular:</label>
+              <input type="tel" name="tel" id="tel" placeholder="Value" maxlength="15" required>
+
+              <label for="email">Email:</label>
+              <input type="email" name="email" id="email" placeholder="Value" maxlength="15" required>
+
+              <input type="submit" value="Entrar" class="btEnviar">
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+  </footer>
+
+  <script>
+    function abrirVideo() {
+      const video = document.getElementById('modalVideo');
+      video.currentTime = 0;
+      video.play();
+      document.getElementById('videoContainer').style.display = 'flex';
+    }
+
+    function fecharVideo() {
+      const video = document.getElementById('modalVideo');
+      video.pause();
+      video.currentTime = 0;
+      document.getElementById('videoContainer').style.display = 'none';
+    }
+  </script>
+</body>
+</html>
